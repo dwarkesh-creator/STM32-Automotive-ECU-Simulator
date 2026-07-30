@@ -1,0 +1,38 @@
+# Eclipse/STM32CubeIDE
+.settings/
+.metadata/
+.project
+.cproject
+.mxproject
+*.launch
+RemoteSystemsTempFiles/
+
+# Build outputs
+Debug/
+Release/
+Build/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE specific
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Documentation build
+*.pdf
+docs/**/*.pdf
